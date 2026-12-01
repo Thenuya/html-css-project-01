@@ -125,13 +125,13 @@
     <!-- ================= 6. CRAFTED SLOWLY & TRUST BADGES ================= -->
     <section id="about" class="trust-section">
       <div class="trust-copy">
-        <h2>CRAFTED SLOWLY, <span>DELIVERED</span> WARMLY</h2>
+        <h2>CRAFTED SLOWLY, <span>DELIVERED</span> <span>WARMLY</span></h2>
         <p>Every order is wrapped in recycled paper and dried orange peel — a small, fragrant hello from our studio.</p>
         <div class="trust-origin">Since 2019 · Kandy</div>
       </div>
 
       <div class="trust-cards">
-        <div class="trust-box">
+        <div class="trust-box is-selected">
           <div class="trust-box-top">FREE SHIPPING</div>
           <div class="trust-box-val">$0</div>
           <div class="trust-box-sub">orders over $80</div>
@@ -229,14 +229,14 @@
         <p class="sign-in-eyebrow">WELCOME BACK</p>
         <h2 id="sign-in-title">SIGN IN</h2>
         <p class="sign-in-note">Enter your details to continue.</p>
-        <form class="sign-in-form" action="#sign-in" method="get">
+        <form class="sign-in-form" action="#sign-in" method="post" onsubmit="event.preventDefault(); document.getElementById('sign-in-status').textContent = 'Sign-in is not connected yet.';">
           <label for="sign-in-email">Email</label>
           <input id="sign-in-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
           <label for="sign-in-password">Password</label>
           <input id="sign-in-password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
           <button class="btn-orange" type="submit">SIGN IN</button>
         </form>
-        <p class="sign-in-note">Account sign-in needs a connected login service.</p>
+        <p id="sign-in-status" class="sign-in-note" aria-live="polite">Account sign-in needs a connected login service.</p>
       </div>
     </section>
 

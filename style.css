@@ -637,6 +637,12 @@
       background-color: #FAFAFB;
     }
 
+    .trust-box.is-selected {
+      border-color: var(--orange);
+      background-color: #FFF8F2;
+      box-shadow: inset 0 0 0 1px var(--orange), 0 5px 16px rgba(240, 135, 51, 0.12);
+    }
+
     .trust-box-top {
       font-size: 8.5px;
       font-weight: 700;
