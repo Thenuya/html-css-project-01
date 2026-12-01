@@ -864,7 +864,7 @@
       font-size: 9px;
       font-weight: 700;
       letter-spacing: 0.14em;
-      color: var(--orange);
+      color: var(--text-dark);
       text-transform: uppercase;
       margin-bottom: 10px;
     }
